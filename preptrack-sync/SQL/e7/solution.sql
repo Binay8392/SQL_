@@ -1,0 +1,2 @@
+-- Return employee name and bonus as a percentage of salary, rounded to two decimals. Treat missing bonus as zero. Return NULL if salary is zero.
+SELECT name,ROUND(100.0 * COALESCE(bonus,0)/NULLIF(salary,0),2) FROM employees;
